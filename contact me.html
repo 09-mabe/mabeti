@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Me</title>
+<link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@100..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <style>
+    /* Contact Page Styles */
+    .contact {
+      font-family: Arial, sans-serif;
+      background-color: rgb(50, 71, 50);
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-start;
+      min-height: 100vh;
+      color: #4811c7;
+    }
+
+    h1, h4 {
+      text-align: center;
+      margin: 5px 0;
+    }
+
+    h1 {
+      margin-top: 10px;
+    }
+
+    .profile-pic {
+      width: 350px;
+      height: 350px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 4px solid #fff;
+      margin-top: 20px;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+    }
+
+    form {
+      width: 90%;
+      max-width: 700px;
+      padding: 20px;
+      background-color: #ebeedd;
+      color: #333;
+      border-radius: 8px;
+      box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+      margin-top: 20px;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 5px;
+      font-weight: bold;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    textarea {
+      width: 100%;
+      padding: 8px;
+      margin-bottom: 15px;
+      border: 1px solid #ddd;
+      border-radius: 4px;
+      box-sizing: border-box;
+    }
+
+    textarea {
+      resize: vertical;
+      height: 150px;
+    }
+
+    .gender-options {
+      margin-bottom: 15px;
+      background-color: #ebeedd;
+    }
+
+    .gender-options label {
+      font-weight: normal;
+      margin-right: 15px;
+      font-size: 18px;
+    }
+
+    input[type="radio"] {
+      margin-right: 5px;
+    }
+
+    input[type="submit"] {
+      background-color: #5cb85c;
+      color: white;
+      padding: 10px 15px;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    input[type="submit"]:hover {
+      background-color: #4cae69;
+    }
+
+    .social-links {
+      text-align: center;
+      margin-top: 30px;
+      font-size: 70;
+    }
+
+    .social-prompt {
+      font-size: 30px;
+      margin-bottom: 10px;
+      color: rgb(251, 255, 0);
+    }
+
+    .social-icon a {
+      display: inline-block;
+      margin: 0 15px;
+      font-size: 2em;
+      color: rgb(245, 189, 6);
+      transition: transform 0.2s ease;
+    }
+
+    .social-icon a:hover {
+      transform: scale(1.2);
+    }
+    .social-icon a:hover :active{
+color: #ff0000;
+    }
+
+    .social-icon a[aria-label="facebook"]:hover { color: #1877f2; }
+    .social-icon a[aria-label="telegram"]:hover { color: #0088cc; }
+    .social-icon a[aria-label="youtube"]:hover { color: #ff0000; }
+    .social-icon a[aria-label="instagram"]:hover { color: #e4405f; }
+
+    .message-box {
+      text-align: center;
+      margin-top: 15px;
+      font-weight: bold;
+      font-size: 18px;
+    }
+  </style>
+</head>
+
+<body class="contact">
+  <nav class="navbar">
+        <ul>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="edu.html">Educational Background</a></li>
+            <li><a href="skills.html">Skills</a></li>
+            <li><a href="project.html">Project</a></li>
+            <li><a href="contact me.html">Contact Me</a></li>
+        </ul>
+    </nav>
+  <img src="cotact1.png" alt="Profile Photo" class="profile-pic" />
+
+  <h1>Contact Me</h1>
+  <section style="font-size: 25px; color: #c5cbd3;">
+    <h4>Name: Mebratu Belete</h4>
+    <h4>Phone: 0955967215</h4>
+    <h4>Email: mebratubelete088@gmail.com</h4>
+    <h4>Address: Burji, WSU</h4>
+  </section>
+
+  <form id="contactForm">
+    <label><b>Full Name:</b></label>
+    <input type="text" id="full_name" name="full_name" required />
+
+    <label><b>Email:</b></label>
+    <input type="email" id="email" name="email" required />
+
+    <div class="gender-options">
+      <label><b>Gender:</b></label>
+      <label><input type="radio" name="gender" value="male" required /> Male</label>
+      <label><input type="radio" name="gender" value="female" /> Female</label>
+    </div>
+
+    <label><b>Message:</b></label>
+    <textarea id="message" name="comment" placeholder="Write your message here" required></textarea>
+
+    <input type="submit" value="Send Message" />
+  </form>
+
+  <div id="messageBox" class="message-box"></div>
+
+  <div class="social-links">
+    <p class="social-prompt"><b>contact me by Social Media</b></p>
+    <div class="social-icon">
+      <a href="https://facebook.com/Joyfulmam" target="_blank" aria-label="facebook"><i class="fab fa-facebook"></i></a>
+      <a href="https://t.me/meb0955" target="_blank" aria-label="telegram"><i class="fab fa-telegram"></i></a>
+      <a href="https://youtube.com" target="_blank" aria-label="youtube"><i class="fab fa-youtube"></i></a>
+      <a href="https://instagram.com/joyful.man.876140" target="_blank" aria-label="instagram"><i class="fab fa-instagram"></i></a>
+    </div>
+  </div>
+
+  <script>
+    document.getElementById("contactForm").addEventListener("submit", function(event) {
+      event.preventDefault();
+
+      const name = document.getElementById("full_name").value.trim();
+      const email = document.getElementById("email").value.trim();
+      const message = document.getElementById("message").value.trim();
+      const messageBox = document.getElementById("messageBox");
+
+      const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+      if (name === "" || message === "") {
+        messageBox.style.color = "red";
+        messageBox.textContent = " Please fill in all required fields.";
+        return;
+      }
+
+      if (!emailPattern.test(email)) {
+        messageBox.style.color = "red";
+        messageBox.textContent = "Invalid email address. Please enter a valid one.";
+        return;
+      }
+
+      
+      messageBox.style.color = "white";
+      messageBox.textContent = " Message sent successfully! Thank you, " + name + ".";
+
+      
+      document.getElementById("contactForm").reset();
+    });
+  </script>
+  <footer>
+    <P style="color: blue;">&copy;Mebratu Belete  2/2018 e.c</P>
+   </footer>
+</body>
+</html>

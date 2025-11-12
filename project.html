@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>My Projects</title>
+<link rel="stylesheet" href="style.css">
+<style>
+    :root{
+        --card-w: 420px;
+        --card-h: 320px;
+        --bg: #383015;
+        --card-bg: #0f0f10;
+        --accent: #6ecbff;
+        --text: #eaeaea;
+    }
+
+    body{
+        margin:0;
+        font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+        background: var(--bg);
+        color: var(--text);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        min-height: 100vh;
+        gap: 18px;
+        padding: 28px 18px;
+        box-sizing: border-box;
+    }
+
+    h1.page-title{
+        margin: 6px 0 0 0;
+        color: var(--accent);
+        font-size: 36px;
+        text-align: center;
+        letter-spacing: 0.6px;
+        color: orangered;
+    }
+
+    .project-grid{
+        display: flex;
+        flex-wrap: wrap;
+        gap: 24px;
+        justify-content: center;
+        width: 100%;
+        max-width: 1100px;
+    }
+
+    .project-card{
+        width: var(--card-w);
+        background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(0,0,0,0.15));
+        border-radius: 12px;
+        padding: 14px;
+        box-sizing: border-box;
+        box-shadow: 0 8px 30px rgba(0,0,0,0.6);
+        color: var(--text);
+        text-align: center;
+        position: relative;
+        overflow: hidden;
+    }
+
+    .project-card h2{
+        font-size: 18px;
+        margin: 0 0 10px 0;
+        color: rgb(192, 159, 70);
+        text-wrap: balance;
+    }
+
+    .image-wrap{
+        width: 100%;
+        height: var(--card-h);
+        border-radius: 8px;
+        position: relative;
+        background: #000;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        overflow: hidden;
+    }
+
+    .image-wrap img.main-img{
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        border-radius: 8px;
+        cursor: pointer;
+        position: relative;
+        z-index: 10;
+        transition: transform .25s ease, opacity .25s ease;
+        box-shadow: 0 6px 18px rgba(0,0,0,0.6);
+    }
+
+    .image-wrap img.extra-img{
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        border-radius: 8px;
+        opacity: 0;
+        transition: opacity .35s ease;
+        z-index: 0;
+        pointer-events: none; /* extras not clickable directly */
+        filter: saturate(.95) brightness(.92);
+    }
+
+    .image-wrap img.fade-in{
+        opacity: 1;
+        z-index: 11;
+    }
+
+    .hint{
+        margin-top:10px;
+        font-size:13px;
+       
+        opacity: .9;
+        color: rgb(238, 90, 5);
+        font-size: 30px;
+       
+    }
+
+    
+      @media (max-width: 480px){
+        :root{--card-w: 220vw; --card-h: 220px}
+        .project-card h2{font-size:16px}
+    }
+  
+</style>
+</head>
+<body>
+    <nav class="navbar">
+        <ul>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="edu.html">Educational Background</a></li>
+            <li><a href="skills.html">Skills</a></li>
+            <li><a href="project.html">Project</a></li>
+            <li><a href="contact me.html">Contact Me</a></li>
+        </ul>
+    </nav>
+
+<h1 class="page-title">My  Projects  </h1>
+
+<div class="project-grid">
+
+    <div class="project-card" data-index="0">
+        <h2>Advanced Database — Bank Management project</h2>
+        <div class="image-wrap" aria-hidden="false">
+            
+            <img class="main-img" src="bank log.png" alt="Bank project main" tabindex="0">
+        
+            <img class="extra-img" src="banks.jpg" alt="bank screenshot 1">
+            <img class="extra-img" src="databspr.jpg" alt="database design">
+            <img class="extra-img" src="entityr.jpg" alt="ER diagram">
+        </div>
+        <div class="hint"><b>Click the image to show the next project background </b></div>
+    </div>
+
+    <div class="project-card" data-index="0">
+        <h2 >Java Calculator Project</h2>
+        <div class="image-wrap" aria-hidden="false">
+            <img class="main-img" src="calcu.jpg" alt="java main" tabindex="0">
+            <img class="extra-img" src="cal1.jpg" alt="java 1">
+            <img class="extra-img" src="cal2.jpg" alt="java2">
+            <img class="extra-img" src="cal3.jpg" alt="java 3">
+            <img class="extra-img" src="cal4.jpg" alt="java 4">
+        </div>
+        <div class="hint"><b>Click the image to show the next project background </b></div>
+    </div>
+    <div class="project-card" data-index="0">
+        <h2 >data communication Mail server project</h2>
+        <div class="image-wrap" aria-hidden="false">
+           
+            <img class="main-img" src="mailp.jpg" alt="mail main" tabindex="0">
+             <img class="extra-img" src="mail.jpg" alt="mail 0">
+           
+            <img class="extra-img" src="mail1.jpg" alt="mail 1">
+            <img class="extra-img" src="mail2.jpg" alt="mail 2">
+             <img class="extra-img" src="mail3.jpg" alt="mail 3">
+              <img class="extra-img" src="mail4.jpg" alt="mail 4">
+            
+        </div>
+        <div class="hint"><b>Click the image to show the next project background </b></div>
+    </div>
+
+</div>
+
+<script>
+
+
+document.querySelectorAll('.project-card').forEach(card => {
+    const main = card.querySelector('.main-img');
+    const extras = Array.from(card.querySelectorAll('.extra-img'));
+    if(!main || extras.length === 0) return;
+
+    function onActivate() {
+        
+        let idx = parseInt(card.dataset.index || '0', 10);
+        if (idx < 0 || idx >= extras.length) idx = 0;
+
+       
+        const extra = extras[idx];
+
+        const temp = main.src;
+        main.src = extra.src;
+        extra.src = temp;
+
+        
+        extra.classList.add('fade-in');
+        setTimeout(()=> extra.classList.remove('fade-in'), 350);
+
+        
+        idx = (idx + 1) % extras.length;
+        card.dataset.index = idx;
+    }
+
+    main.addEventListener('click', onActivate);
+    
+    main.addEventListener('keydown', (e) => {
+        if(e.key === 'Enter' || e.key === ' '){
+            e.preventDefault();
+            onActivate();
+        }
+    });
+});
+</script>
+<footer>
+    <P style="color: blue;">&copy;Mebratu Belete  2/2018 e.c</P>
+   </footer>
+</body>
+</html>
